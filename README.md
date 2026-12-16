@@ -30,10 +30,14 @@ Grant portal: https://chatlabcontact.github.io/ALG-786-OER/
 
 ## Faculty Team
 
-- Kazi Aminul Islam, PhD — Machine Learning OER development
-- Md Abdullah Al Hafiz Khan, PhD — ALG project faculty team
-- Sahidul Islam, PhD — ALG project faculty team
+All three faculty members are part of the Affordable Learning Georgia project team.
 
-## Source Organization and Attribution
+- **Md Abdullah Al Hafiz Khan, PhD** — Project Lead; Neural Networks and Deep Learning OER development
+- **Kazi Aminul Islam, PhD** — Machine Learning OER development
+- **Sahidul Islam, PhD** — Project collaboration; hands-on material preparation and organization; final report preparation
 
-The initial Machine Learning module organization and linked course resources were developed and organized by Kazi Aminul Islam as part of the Affordable Learning Georgia project. Existing external resource links are preserved at their original destinations. This repository provides a maintainable GitHub Pages structure for the shared ALG project.
+## Machine Learning OER Attribution
+
+The Machine Learning OER materials in this repository are developed and organized primarily by **Kazi Aminul Islam, PhD**, as part of the shared Affordable Learning Georgia project. The repository is maintained as the public GitHub Pages home for the Machine Learning OER deliverables.
+
+Existing external resources retain their original attribution and licensing requirements.
