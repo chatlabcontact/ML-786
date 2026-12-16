@@ -4,23 +4,21 @@ Machine Learning OER course materials developed under Affordable Learning Georgi
 
 ## Course Organization
 
-The course site preserves the Machine Learning module organization used in the project course manager:
-
-- Start Here
-- Syllabus
-- M0: Foundations of ML
+- M0: Foundations of Machine Learning
 - M1: Data Preprocessing
-- M2: Unsupervised Algorithm
+- M2: Unsupervised Learning
 - M3: Supervised Learning
-- M4: Evaluation
-- M5: Support Vector Machine
-- M6: ML Software
-- M7: Neural Network
-- M8: CNN
-- M9: Deep Learning
-- M10: Optimization
-- M11: Ensemble Approach
-- M12: Privacy-Preserving ML
+- M4: Model Evaluation
+- M5: Support Vector Machines and Kernels
+- M6: Machine Learning Software
+- M7: Neural Networks
+- M8: Convolutional Neural Networks
+- M9: Deep Learning, Model Interpretation, and Generative Models
+- M10: Regression and Optimization
+- M11: Ensemble Learning
+- M12: Privacy-Preserving Machine Learning
+
+The course site organizes lecture topics, hands-on activities, Colab notebooks, and external OER resources module by module.
 
 ## Project
 
@@ -33,11 +31,24 @@ Grant portal: https://chatlabcontact.github.io/ALG-786-OER/
 All three faculty members are part of the Affordable Learning Georgia project team.
 
 - **Md Abdullah Al Hafiz Khan, PhD** — Project Lead; Neural Networks and Deep Learning OER development
-- **Kazi Aminul Islam, PhD** — Machine Learning OER development
+- **Kazi Aminul Islam, PhD** — Machine Learning OER development and organization
 - **Sahidul Islam, PhD** — Project collaboration; hands-on material preparation and organization; final report preparation
 
 ## Machine Learning OER Attribution
 
-The Machine Learning OER materials in this repository are developed and organized primarily by **Kazi Aminul Islam, PhD**, as part of the shared Affordable Learning Georgia project. The repository is maintained as the public GitHub Pages home for the Machine Learning OER deliverables.
+The Machine Learning OER materials in this repository are developed and organized primarily by **Kazi Aminul Islam, PhD**, as part of the shared Affordable Learning Georgia project.
 
-Existing external resources retain their original attribution and licensing requirements.
+Existing third-party OER resources retain their original attribution and licensing requirements.
+
+## Resource Structure
+
+Where available, modules use the following structure:
+
+```
+modules/mX/
+  index.html
+  hands-on/
+  slides/
+```
+
+Hands-on pages and external OER/Colab links are included in the repository. Lecture-slide PDFs should be placed in the corresponding `slides/` folders when copied from the project source files.
