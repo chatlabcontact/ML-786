@@ -16,7 +16,7 @@ Machine Learning OER course materials developed under Affordable Learning Georgi
 - M9: Deep Learning, Model Interpretation, and Generative Models
 - M10: Regression and Optimization
 - M11: Ensemble Learning
-- M12: Privacy-Preserving Machine Learning
+- M12: Privacy-Preserving Machine Learning (Additional Module; detailed OER materials pending)
 
 The course site organizes lecture topics, hands-on activities, Colab notebooks, and external OER resources module by module.
 
@@ -52,3 +52,11 @@ modules/mX/
 ```
 
 Hands-on pages and external OER/Colab links are included in the repository. Lecture-slide PDFs should be placed in the corresponding `slides/` folders when copied from the project source files.
+
+
+## Accessibility and Reuse
+
+- [Accessibility statement](ACCESSIBILITY.md)
+- [Licensing and reuse guidance](LICENSE.md)
+
+M12 is retained as an additional module from the original course manager; detailed OER materials are not yet included in the current repository release.
